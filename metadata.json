@@ -1,0 +1,6 @@
+{
+  "name": "Marti Dental Clinic",
+  "description": "Bilingual landing page for Marti Dental Clinic with interactive booking form and custom UI components.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
